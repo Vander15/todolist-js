@@ -1,0 +1,353 @@
+/* =======================
+   FONT & RESET
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #200302;
+  color: #fff;
+  overflow-x: hidden;
+  transition: background 0.6s ease, color 0.4s ease;
+}
+
+/* =======================
+   LIGHT MODE
+======================= */
+body.light {
+  background: linear-gradient(#8ecfff, #d7f3ff);
+  color: #111;
+}
+
+/* =======================
+   APP WRAPPER
+======================= */
+.app {
+  width: 90%;
+  max-width: 500px;
+  margin: 100px auto 40px;
+  padding: 25px;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  transition: 0.4s ease;
+}
+
+body.light .app {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* =======================
+   TITLE
+======================= */
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* =======================
+   INPUT + BUTTON TAMBAH
+======================= */
+.controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.controls input {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+.controls button {
+  padding: 12px 18px;
+  background: #6a5af9;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.controls button:hover {
+  background: #5845ff;
+}
+
+body.light .controls button {
+  background: #ffaa00;
+}
+
+body.light .controls button:hover {
+  background: #ff9800;
+}
+
+/* =======================
+   FILTER BUTTONS
+======================= */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0;
+  gap: 10px;
+}
+
+.filterBtn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  background: #2f2a45;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.filterBtn.active {
+  background: #6a5af9;
+}
+
+body.light .filterBtn {
+  background: #fff;
+  color: #111;
+}
+
+body.light .filterBtn.active {
+  background: #ffaa00;
+  color: #000;
+}
+
+/* =======================
+   TODO LIST ITEMS
+======================= */
+.todo-list {
+  margin-top: 10px;
+}
+
+.todo {
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.05);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+body.light .todo {
+  background: rgba(255,255,255,0.8);
+}
+
+.todo input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.todo .text {
+  flex: 1;
+  font-size: 16px;
+}
+
+.todo.done .text {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* EDIT INPUT */
+.editInput {
+  flex: 1;
+  padding: 8px 10px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.actions button:nth-child(1) {
+  background: #3d8bfd;
+  color: #fff;
+}
+
+.actions button:nth-child(2) {
+  background: #073ff7;
+  color: #fff;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+/* =======================
+   EMPTY PLACEHOLDER
+======================= */
+.empty {
+  text-align: center;
+  margin: 30px 0;
+  opacity: 0.7;
+  font-size: 17px;
+}
+
+/* =======================
+   CLEAR ALL BUTTON
+======================= */
+.clear-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  background: #073ff7;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  background: #073ff7;
+}
+
+/* =======================
+   THEME TOGGLE BUTTON
+======================= */
+.theme-toggle {
+  position: fixed;
+  right: 20px;
+  top: 20px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #073ff7;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-size: 15px;
+  transition: 0.3s;
+  z-index: 20;
+}
+
+.theme-toggle:hover {
+  background: #5845ff;
+}
+
+body.light .theme-toggle {
+  background: #ffcf33;
+  color: #000;
+}
+
+body.light .theme-toggle:hover {
+  background: #ffb400;
+}
+
+/* =======================
+   BINTANG GALAXY
+======================= */
+#particleContainer span {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(255,255,255,0.8);
+  border-radius: 50%;
+  animation: starFloat linear infinite;
+}
+
+@keyframes starFloat {
+  from { transform: translateY(0); }
+  to { transform: translateY(-100vh); }
+}
+
+body:not(.light) #particleContainer {
+  display: block;
+}
+
+body.light #particleContainer {
+  display: none;
+}
+
+/* =======================
+   GALAXY BACKGROUND ANIMATION
+======================= */
+@keyframes galaxyBG {
+  0% { background: #0a0220; }
+  50% { background: #12063a; }
+  100% { background: #0a0220; }
+}
+
+body:not(.light) {
+  animation: galaxyBG 12s ease infinite;
+}
+
+/* =======================
+   SUN (LIGHT MODE)
+======================= */
+.sun {
+  position: fixed;
+  top: 60px;
+  left: 60px;
+  width: 120px;
+  height: 120px;
+  background: #ffdf33;
+  border-radius: 50%;
+  box-shadow: 0 0 40px #ffef88;
+  z-index: 1;
+  display: none;
+}
+
+body.light .sun {
+  display: block;
+}
+
+/* =======================
+   CLOUDS (LIGHT MODE)
+======================= */
+#cloudContainer .cloud {
+  position: fixed;
+  background: #fff;
+  opacity: 0.9;
+  border-radius: 50px;
+  box-shadow: 40px 20px 0 10px #fff, 80px 15px 0 25px #fff;
+  width: var(--size);
+  height: calc(var(--size) * 0.6);
+  top: var(--top);
+  left: var(--left);
+  animation: cloudMove linear infinite;
+}
+
+@keyframes cloudMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(150vw); }
+}
+
+body:not(.light) .cloud {
+  display: none;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List Modern</title>
+
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="themeToggle" class="theme-toggle click-anim fixed-theme">🌙 Mode Malam</button>
+
+  <div class="sun" id="sun"></div>
+  <div id="cloudContainer"></div>
+  <div id="particleContainer" class="particles"></div>
+
+  <main class="app">
+    <h1>To-Do List</h1>
+
+    <div class="controls">
+      <input id="taskInput" type="text" placeholder="Tambah tugas baru...">
+      <button id="addBtn" class="click-anim">Tambah</button>
+    </div>
+
+    <div class="filters">
+      <button class="filterBtn active click-anim" data-filter="all">Semua</button>
+      <button class="filterBtn click-anim" data-filter="active">Aktif</button>
+      <button class="filterBtn click-anim" data-filter="done">Selesai</button>
+    </div>
+
+    <ul id="todoList" class="todo-list"></ul>
+
+    <div id="empty" class="empty" hidden>✨ Belum ada tugas</div>
+
+    <button id="clearAll" class="clear-btn click-anim">Hapus Semua</button>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
